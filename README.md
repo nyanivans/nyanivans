@@ -9,7 +9,7 @@ $\color{#ff9cb5}{\text{art  by  blkventi  on  X :p}}$
 <img src="https://file.garden/ahSPOTJ4EwldTIs5/Untitled1800_20260525135528.png" width=100>
 
 
-[carrd💞](https://nyanivans.carrd.co)‎ ‎  ‎ ‎‎ ‎‎‎ ‎ ‎‎ ‎ ‎ ‎ ‎‎ ‎ [ata💞](https://reindrop.atabook.org)
+[carrd💞](https://nyanivans.carrd.co)‎ ‎  ‎ ‎‎ ‎‎‎ ‎ ‎‎ ‎ ‎ ‎ ‎‎ ‎ [ata💞](https://nyanivans.atabook.org)
 
 
 </div>
