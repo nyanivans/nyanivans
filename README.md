@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nyanivans/nyanivans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$\color{#ff9cb5}{\text{me! <3}}$
 
-Here are some ideas to get you started:
+<img src="https://file.garden/ahSPOTJ4EwldTIs5/Untitled1799_20260525134352.png" width=500>  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$\color{#ff9cb5}{\text{art  by  blkventi  on  X :p}}$
+
+<img src="https://file.garden/ahSPOTJ4EwldTIs5/Untitled1800_20260525135528.png" width=100>
+
+
+[carrd💞](https://nyanivans.carrd.co)‎ ‎  ‎ ‎‎ ‎‎‎ ‎ ‎‎ ‎ ‎ ‎ ‎‎ ‎ [ata💞](https://reindrop.atabook.org)
+
+
+</div>
